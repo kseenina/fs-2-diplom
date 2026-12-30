@@ -9,8 +9,10 @@
 ## Правила запуска проекта
 1. Клонировать репозиторий
 2. Выполнить composer install
-3. Создать .env из .env.example
+3. Создать .env из .env.example через команду copy .env.example .env
 4. Сгенерировать ключ приложения через php artisan key:generate
-5. Запустить сервер при помощи php artisan serve
+5. Убедиться, что существует файл database/database.sqlite
+6. Выполнить php artisan migrate
+7. Запустить сервер при помощи php artisan serve
 
 ## Структура проекта
